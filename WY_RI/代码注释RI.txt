@@ -1,0 +1,6 @@
+ZZ_regressor_trainer_all_pics_TCI  训练与测试详细流程，如旋转操作，MAE和RMSE设置
+
+Z_train_all_pics_TCINet+PAM+3D_ECA  用于训练和测试各时序长度与RI阈值数据集，手动调整【190行 action = 'evaluate'】
+
+
+

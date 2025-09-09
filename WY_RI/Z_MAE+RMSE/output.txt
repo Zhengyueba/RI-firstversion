@@ -1,0 +1,162 @@
+ep=452-t_loss=2.19-v_loss=7.87.ckpt, 7.336626, 90.924644
+
+现在开始测试
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=400-t_loss=2.36-v_loss=8.18.ckpt-导入预训练模型成功
+MAE loss:8.248211860656738
+RMSE loss:10.516803741455078
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=401-t_loss=2.52-v_loss=7.99.ckpt-导入预训练模型成功
+MAE loss:7.358586311340332
+RMSE loss:9.539444923400879
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=402-t_loss=2.34-v_loss=8.28.ckpt-导入预训练模型成功
+MAE loss:7.266472339630127
+RMSE loss:9.367470741271973
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=403-t_loss=2.45-v_loss=9.20.ckpt-导入预训练模型成功
+MAE loss:9.769492149353027
+RMSE loss:12.204120635986328
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=404-t_loss=2.49-v_loss=8.25.ckpt-导入预训练模型成功
+MAE loss:8.169486045837402
+RMSE loss:10.526762962341309
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=405-t_loss=2.34-v_loss=8.52.ckpt-导入预训练模型成功
+MAE loss:7.336139678955078
+RMSE loss:9.394960403442383
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=406-t_loss=2.38-v_loss=7.82.ckpt-导入预训练模型成功
+MAE loss:7.5222086906433105
+RMSE loss:9.690650939941406
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=407-t_loss=2.38-v_loss=7.86.ckpt-导入预训练模型成功
+MAE loss:7.044792652130127
+RMSE loss:9.193014144897461
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=408-t_loss=2.34-v_loss=8.15.ckpt-导入预训练模型成功
+MAE loss:7.578164577484131
+RMSE loss:9.716131210327148
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=409-t_loss=2.37-v_loss=8.02.ckpt-导入预训练模型成功
+MAE loss:7.4872145652771
+RMSE loss:9.610401153564453
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=410-t_loss=2.44-v_loss=8.02.ckpt-导入预训练模型成功
+MAE loss:8.318046569824219
+RMSE loss:10.682648658752441
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=411-t_loss=2.45-v_loss=8.12.ckpt-导入预训练模型成功
+MAE loss:7.707263946533203
+RMSE loss:10.070332527160645
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=412-t_loss=2.44-v_loss=7.86.ckpt-导入预训练模型成功
+MAE loss:7.384774208068848
+RMSE loss:9.62414264678955
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=413-t_loss=2.39-v_loss=8.06.ckpt-导入预训练模型成功
+MAE loss:7.431601047515869
+RMSE loss:9.586048126220703
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=414-t_loss=2.44-v_loss=8.00.ckpt-导入预训练模型成功
+MAE loss:7.569945335388184
+RMSE loss:9.76762866973877
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=415-t_loss=2.28-v_loss=8.00.ckpt-导入预训练模型成功
+MAE loss:7.7739715576171875
+RMSE loss:9.902195930480957
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=416-t_loss=2.50-v_loss=8.64.ckpt-导入预训练模型成功
+MAE loss:8.759284019470215
+RMSE loss:10.929574012756348
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=417-t_loss=2.34-v_loss=7.69.ckpt-导入预训练模型成功
+MAE loss:8.044325828552246
+RMSE loss:10.444707870483398
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=418-t_loss=2.37-v_loss=8.02.ckpt-导入预训练模型成功
+MAE loss:8.04277515411377
+RMSE loss:10.314263343811035
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=419-t_loss=2.37-v_loss=8.14.ckpt-导入预训练模型成功
+MAE loss:8.266135215759277
+RMSE loss:10.528746604919434
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=420-t_loss=2.38-v_loss=8.09.ckpt-导入预训练模型成功
+MAE loss:8.033884048461914
+RMSE loss:10.403396606445312
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=421-t_loss=2.42-v_loss=7.95.ckpt-导入预训练模型成功
+MAE loss:7.585860252380371
+RMSE loss:9.92838191986084
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=422-t_loss=2.33-v_loss=8.01.ckpt-导入预训练模型成功
+MAE loss:7.260502815246582
+RMSE loss:9.32952880859375
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=423-t_loss=2.50-v_loss=8.62.ckpt-导入预训练模型成功
+MAE loss:9.044134140014648
+RMSE loss:11.500316619873047
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=424-t_loss=2.45-v_loss=8.09.ckpt-导入预训练模型成功
+MAE loss:7.387997150421143
+RMSE loss:9.557903289794922
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=425-t_loss=2.51-v_loss=8.33.ckpt-导入预训练模型成功
+MAE loss:8.256987571716309
+RMSE loss:10.516886711120605
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=426-t_loss=2.26-v_loss=7.99.ckpt-导入预训练模型成功
+MAE loss:7.174744129180908
+RMSE loss:9.26056957244873
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=427-t_loss=2.61-v_loss=8.07.ckpt-导入预训练模型成功
+MAE loss:7.048600196838379
+RMSE loss:9.048568725585938
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=428-t_loss=2.40-v_loss=8.12.ckpt-导入预训练模型成功
+MAE loss:7.2523651123046875
+RMSE loss:9.308131217956543
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=429-t_loss=2.30-v_loss=8.24.ckpt-导入预训练模型成功
+MAE loss:7.192821979522705
+RMSE loss:9.238916397094727
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=430-t_loss=2.34-v_loss=7.90.ckpt-导入预训练模型成功
+MAE loss:7.584177494049072
+RMSE loss:9.629192352294922
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=431-t_loss=2.53-v_loss=8.18.ckpt-导入预训练模型成功
+MAE loss:7.578091621398926
+RMSE loss:9.606518745422363
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=432-t_loss=2.53-v_loss=7.86.ckpt-导入预训练模型成功
+MAE loss:7.109714031219482
+RMSE loss:9.080486297607422
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=433-t_loss=2.36-v_loss=7.99.ckpt-导入预训练模型成功
+MAE loss:7.329774856567383
+RMSE loss:9.342911720275879
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=434-t_loss=2.35-v_loss=8.09.ckpt-导入预训练模型成功
+MAE loss:7.2860493659973145
+RMSE loss:9.27901554107666
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=435-t_loss=2.39-v_loss=8.08.ckpt-导入预训练模型成功
+MAE loss:7.305947780609131
+RMSE loss:9.288378715515137
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=436-t_loss=2.27-v_loss=7.98.ckpt-导入预训练模型成功
+MAE loss:7.122710227966309
+RMSE loss:9.091180801391602
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=437-t_loss=2.43-v_loss=8.13.ckpt-导入预训练模型成功
+MAE loss:7.181030750274658
+RMSE loss:9.208677291870117
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=438-t_loss=2.34-v_loss=8.19.ckpt-导入预训练模型成功
+MAE loss:7.378516674041748
+RMSE loss:9.461495399475098
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=439-t_loss=2.34-v_loss=7.97.ckpt-导入预训练模型成功
+MAE loss:7.386072635650635
+RMSE loss:9.242636680603027
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=440-t_loss=2.29-v_loss=8.05.ckpt-导入预训练模型成功
+MAE loss:7.549479961395264
+RMSE loss:9.787217140197754
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=441-t_loss=2.22-v_loss=7.67.ckpt-导入预训练模型成功
+MAE loss:7.457980632781982
+RMSE loss:9.515353202819824
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=442-t_loss=2.21-v_loss=7.89.ckpt-导入预训练模型成功
+MAE loss:7.336070537567139
+RMSE loss:9.352092742919922
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=443-t_loss=2.54-v_loss=8.38.ckpt-导入预训练模型成功
+MAE loss:7.271649360656738
+RMSE loss:9.248905181884766
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=444-t_loss=2.33-v_loss=8.08.ckpt-导入预训练模型成功
+MAE loss:7.44453763961792
+RMSE loss:9.522538185119629
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=445-t_loss=2.36-v_loss=7.94.ckpt-导入预训练模型成功
+MAE loss:7.194858074188232
+RMSE loss:9.317851066589355
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=446-t_loss=2.20-v_loss=8.85.ckpt-导入预训练模型成功
+MAE loss:7.519715309143066
+RMSE loss:9.618330955505371
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=447-t_loss=2.19-v_loss=8.45.ckpt-导入预训练模型成功
+MAE loss:7.175004482269287
+RMSE loss:9.061745643615723
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=448-t_loss=2.22-v_loss=7.82.ckpt-导入预训练模型成功
+MAE loss:7.2372918128967285
+RMSE loss:9.179557800292969
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=449-t_loss=2.30-v_loss=7.96.ckpt-导入预训练模型成功
+MAE loss:7.079589366912842
+RMSE loss:9.213044166564941
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=450-t_loss=2.15-v_loss=7.90.ckpt-导入预训练模型成功
+MAE loss:7.145233154296875
+RMSE loss:9.169598579406738
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=451-t_loss=2.17-v_loss=7.90.ckpt-导入预训练模型成功
+MAE loss:7.589113235473633
+RMSE loss:9.822619438171387
+D:/RI_project/WY_RI/saved_models/reproduce_CNN-TC-6pic-TCIR/temp-seed-2005-1e-3-WH74-MAE-regressor_res_TCN_TCINet/Z/ep=452-t_loss=2.19-v_loss=7.87.ckpt-导入预训练模型成功
+MAE loss:7.336626052856445
+RMSE loss:9.535441398620605
